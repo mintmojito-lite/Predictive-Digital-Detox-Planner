@@ -1,0 +1,122 @@
+{
+    "05:00 PM": {
+        "cls": 22,
+        "action": "DELIVER",
+        "recommendation": "Gym / Sports"
+    },
+    "06:00 PM": {
+        "cls": 22,
+        "action": "DELIVER",
+        "recommendation": "Hostel shenanigans"
+    },
+    "07:00 PM": {
+        "cls": 22,
+        "action": "DELIVER",
+        "recommendation": "Watch Anime/Series"
+    },
+    "08:00 PM": {
+        "cls": 19,
+        "action": "DELIVER",
+        "recommendation": "Gaming with squad"
+    },
+    "09:00 PM": {
+        "cls": 19,
+        "action": "DELIVER",
+        "recommendation": "Call a friend"
+    },
+    "10:00 PM": {
+        "cls": 19,
+        "action": "DELIVER",
+        "recommendation": "Scroll Memes"
+    },
+    "11:00 PM": {
+        "cls": 14,
+        "action": "DELIVER",
+        "recommendation": "Prepare for tomorrow"
+    },
+    "12:00 AM": {
+        "cls": 14,
+        "action": "DELIVER",
+        "recommendation": "Deep Work (if awake)"
+    },
+    "01:00 AM": {
+        "cls": 14,
+        "action": "DELIVER",
+        "recommendation": "Deep Work (if awake)"
+    },
+    "02:00 AM": {
+        "cls": 14,
+        "action": "DELIVER",
+        "recommendation": "Sleep (Highly Recommended)"
+    },
+    "03:00 AM": {
+        "cls": 14,
+        "action": "DELIVER",
+        "recommendation": "Listen to Lo-Fi beats"
+    },
+    "04:00 AM": {
+        "cls": 14,
+        "action": "DELIVER",
+        "recommendation": "Sleep (Highly Recommended)"
+    },
+    "05:00 AM": {
+        "cls": 14,
+        "action": "DELIVER",
+        "recommendation": "Meditation"
+    },
+    "06:00 AM": {
+        "cls": 24,
+        "action": "DELIVER",
+        "recommendation": "Morning Jog"
+    },
+    "07:00 AM": {
+        "cls": 24,
+        "action": "DELIVER",
+        "recommendation": "Meditation"
+    },
+    "08:00 AM": {
+        "cls": 34,
+        "action": "DELIVER",
+        "recommendation": "Library nap"
+    },
+    "09:00 AM": {
+        "cls": 64,
+        "action": "PRIORITIZE",
+        "recommendation": "Important tasks only."
+    },
+    "10:00 AM": {
+        "cls": 59,
+        "action": "PRIORITIZE",
+        "recommendation": "Important tasks only."
+    },
+    "11:00 AM": {
+        "cls": 74,
+        "action": "PRIORITIZE",
+        "recommendation": "Important tasks only."
+    },
+    "12:00 PM": {
+        "cls": 63,
+        "action": "PRIORITIZE",
+        "recommendation": "Important tasks only."
+    },
+    "01:00 PM": {
+        "cls": 29,
+        "action": "DELIVER",
+        "recommendation": "Check tech news"
+    },
+    "02:00 PM": {
+        "cls": 27,
+        "action": "DELIVER",
+        "recommendation": "Walk around campus"
+    },
+    "03:00 PM": {
+        "cls": 35,
+        "action": "DELIVER",
+        "recommendation": "Cafeteria chill"
+    },
+    "04:00 PM": {
+        "cls": 27,
+        "action": "DELIVER",
+        "recommendation": "Cafeteria chill"
+    }
+}

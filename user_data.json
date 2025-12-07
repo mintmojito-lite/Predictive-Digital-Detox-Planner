@@ -1,0 +1,9 @@
+{
+  "events": [
+    {"time": "09:00", "duration": 1, "pre_stress": 1, "post_stress": 0, "type": "meeting"},
+    {"time": "10:00", "duration": 1, "pre_stress": 0, "post_stress": 0, "type": "lecture"},
+    {"time": "11:00", "duration": 2, "pre_stress": 2, "post_stress": 1, "type": "exam"},
+    {"time": "15:00", "duration": 1, "pre_stress": 0, "post_stress": 1, "type": "fun"}
+  ],
+  "screen_time_hours_today": 2.5
+}
